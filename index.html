@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AppTask - Organize sua vida</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configura Dark Mode no Tailwind
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-900 dark:text-gray-200">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full bg-white/70 dark:bg-gray-800/70 backdrop-blur-md shadow z-50">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-indigo-600 dark:text-indigo-400">AppTask</a>
+      <nav class="flex items-center gap-6">
+        <a href="#funcionalidades" class="hover:text-indigo-500">Funcionalidades</a>
+        <a href="#depoimentos" class="hover:text-indigo-500">Depoimentos</a>
+        <a href="#faq" class="hover:text-indigo-500">FAQ</a>
+        <button id="toggleDark" class="px-3 py-1 border rounded-lg text-sm hover:bg-indigo-600 hover:text-white transition">
+          🌙
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center px-4 bg-gradient-to-r from-indigo-500 to-purple-600 text-white pt-20">
+    <h1 class="text-5xl font-bold mb-4">AppTask</h1>
+    <p class="text-xl mb-6">Organize suas tarefas de forma simples e rápida</p>
+    <div class="flex gap-4">
+      <a href="#" class="px-6 py-3 bg-white text-indigo-600 font-semibold rounded-xl hover:bg-gray-100 transition">Baixar Agora</a>
+      <a href="#funcionalidades" class="px-6 py-3 border border-white rounded-xl hover:bg-white hover:text-indigo-600 transition">Saiba Mais</a>
+    </div>
+    <img src="img/mockup-celular.png" alt="AppTask App" class="mt-10 w-72 drop-shadow-2xl">
+  </section>
+
+  <!-- Funcionalidades -->
+  <section id="funcionalidades" class="py-20 px-6 max-w-6xl mx-auto text-center">
+    <h2 class="text-3xl font-bold mb-12">Funcionalidades</h2>
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">📋 Organize tarefas</h3>
+        <p>Crie listas e mantenha seu dia organizado.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">⏰ Lembretes</h3>
+        <p>Receba notificações para nunca esquecer um compromisso.</p>
+      </div>
+      <div class="bg-white dark:bg-gray-800 shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-semibold mb-2">✨ Interface Simples</h3>
+        <p>Design intuitivo para focar no que importa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="bg-gray-100 dark:bg-gray-800 py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-12">O que dizem nossos usuários</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-md">
+        <p>"Esse app mudou minha rotina. Agora consigo gerenciar tudo com facilidade!"</p>
+        <span class="block mt-4 font-semibold">– Maria Silva</span>
+      </div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow-md">
+        <p>"Simples, rápido e eficiente. Recomendo para todo mundo."</p>
+        <span class="block mt-4 font-semibold">– João Souza</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 px-6 max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold mb-8 text-center">Perguntas Frequentes</h2>
+    <div class="space-y-4">
+      <details class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow">
+        <summary class="cursor-pointer font-semibold">O AppTask é gratuito?</summary>
+        <p class="mt-2">Sim! O app possui versão gratuita com recursos básicos.</p>
+      </details>
+      <details class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow">
+        <summary class="cursor-pointer font-semibold">Funciona em quais dispositivos?</summary>
+        <p class="mt-2">Disponível para Android e iOS.</p>
+      </details>
+      <details class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow">
+        <summary class="cursor-pointer font-semibold">Preciso de internet para usar?</summary>
+        <p class="mt-2">Não, você pode criar e editar tarefas offline.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-20 px-6 bg-indigo-600 text-white text-center">
+    <h2 class="text-3xl font-bold mb-6">Baixe agora e organize sua vida!</h2>
+    <a href="#" class="px-8 py-4 bg-white text-indigo-600 font-bold rounded-xl hover:bg-gray-100 transition">Baixar App</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-200 py-8 mt-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <span>© 2025 AppTask. Todos os direitos reservados.</span>
+      <div class="flex gap-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-indigo-400">Política de Privacidade</a>
+        <a href="#" class="hover:text-indigo-400">Contato</a>
+        <a href="#" class="hover:text-indigo-400">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
